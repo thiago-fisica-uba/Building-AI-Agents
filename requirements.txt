@@ -1,0 +1,20 @@
+# Python 3.13. Class 5 uses its own environment, see the README.
+a2a-sdk[http-server]==1.4.1
+faiss-cpu==1.16.1
+google-adk[a2a,mcp]==2.17.1
+google-genai[local-tokenizer]==3.12.0
+httpx==0.29.0
+huggingface_hub==2.8.0
+jupyterlab==4.7.0
+matplotlib==3.11.2
+mcp==2.4.1
+numpy==2.5.5
+pillow==13.0.0
+pydantic==2.14.4
+pypdf==7.4.2
+pytest==9.2.0
+python-dotenv==1.2.4
+requests==2.34.2
+scikit-learn==1.10.0
+scipy==1.18.1
+uvicorn==0.58.0

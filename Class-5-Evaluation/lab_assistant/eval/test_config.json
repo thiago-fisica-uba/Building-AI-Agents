@@ -1,0 +1,12 @@
+{
+  "criteria": {
+    "tool_trajectory_avg_score": 1.0,
+    "response_match_score": 0.8,
+    "numeric_match": 1.0
+  },
+  "custom_metrics": {
+    "numeric_match": {
+      "code_config": {"name": "lab_assistant.evaluation.numeric_match_metric"}
+    }
+  }
+}
